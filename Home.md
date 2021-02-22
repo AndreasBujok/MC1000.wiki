@@ -19,7 +19,7 @@ These repository will be stay for all homebrew software for these PCB like an Ar
 [Top](#system)
 
 ## Hardware<a id="hw"></a>
-- [INTEL 8039](AndreasBujok/MC1000/Datasheet/8039/INTEL_8048.pdf) 8bit CPU
+- [INTEL 8039](https://github.com/AndreasBujok/MC1000/tree/master/Datasheet/8039/INTEL_8048.pdf) 8bit CPU
 - [INTEL 8251](AndreasBujok/MC1000/tree/master/Datasheet/8251/intel_8251.pdf) UART
 - [INTEL 8279](AndreasBujok/MC1000/tree/master/Datasheet/INTEL_8279.pdf) Keyboard/Display Interface
 - 2 x [INTEL 8243](AndreasBujok/MC1000/tree/master/Datasheet/8243/INTEL_8243.pdf) Input/Output Expander
