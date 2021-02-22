@@ -7,6 +7,7 @@ __Table of content__
 - [Mainboard](#pcb)
 - [Keyboard](#kbd)
 - [Assembler](#tasm32)
+- [UltraEdit](#ue)
 - [GPIO](#gpio)
 
 
@@ -64,7 +65,10 @@ For execute the TASM, use the **go.bat** batchfile.
 
 [Top](#system)
 
+## UltraEdit<a id="ue"></a>
+If you use UltraEdit as Texteditor for assembling, you can import the [8039wordfile.txt](https://github.com/AndreasBujok/MC1000/tree/master/UltraEdit-32) for Syntax highlighting.
 
+[Top](#system)
 
 ## GPIO<a id="gpio"></a>
 
