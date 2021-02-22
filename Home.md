@@ -20,9 +20,9 @@ These repository will be stay for all homebrew software for these PCB like an Ar
 
 ## Hardware<a id="hw"></a>
 - [INTEL 8039](https://github.com/AndreasBujok/MC1000/tree/master/Datasheet/8039/INTEL_8048.pdf) 8bit CPU
-- [INTEL 8251](AndreasBujok/MC1000/tree/master/Datasheet/8251/intel_8251.pdf) UART
-- [INTEL 8279](AndreasBujok/MC1000/tree/master/Datasheet/INTEL_8279.pdf) Keyboard/Display Interface
-- 2 x [INTEL 8243](AndreasBujok/MC1000/tree/master/Datasheet/8243/INTEL_8243.pdf) Input/Output Expander
+- [INTEL 8251](https://github.com/AndreasBujok/MC1000/tree/master/Datasheet/8251/intel_8251.pdf) UART
+- [INTEL 8279](https://github.com/AndreasBujok/MC1000/tree/master/Datasheet/INTEL_8279.pdf) Keyboard/Display Interface
+- 2 x [INTEL 8243](https://github.com/AndreasBujok/MC1000/tree/master/Datasheet/8243/INTEL_8243.pdf) Input/Output Expander
 - Program on 2716/2732 EPROM
 - Program memory extendible to additional 2716/2732 EPROM
 - 4 digit 7 segment Display
@@ -43,8 +43,8 @@ These repository will be stay for all homebrew software for these PCB like an Ar
 [Top](#system)
 
 ## Assembler<a id="tasm32"></a>
-As Assembler i provide the [TASM](AndreasBujok/MC1000/tree/master/TASM32) for the 8039 uC.
-I also provide the [dasm](AndreasBujok/MC1000/tree/master/dasm) (crossplatform) as second source.
+As Assembler i provide the [TASM](https://github.com/AndreasBujok/MC1000/tree/master/TASM32) for the 8039 uC.
+I also provide the [dasm](https://github.com/AndreasBujok/MC1000/tree/master/dasm) (crossplatform) as second source.
 
 I prefer the **TASM** (under Windows) and therefore all the ***.src** files are developed with the TASM syntax, because i got additional an ***.lst** listfile (could not find HowTo with dasm).
 
@@ -52,7 +52,7 @@ I prefer the **TASM** (under Windows) and therefore all the ***.src** files are 
 1. Append the path where the TASM executable located to the system **PATH** variable.
 2. Create a new system variable **TASMTABS** with the path for the TASM *.tab files 
 
-See: [TASM Manual](AndreasBujok/MC1000/tree/master/TASM32/TASMMAN.HTM#ENVIRONMENT_VARIABLES)
+See: [TASM Manual](https://github.com/AndreasBujok/MC1000/tree/master/TASM32/TASMMAN.HTM#ENVIRONMENT_VARIABLES)
 
 ## Execute ##
 For execute the TASM, use the **go.bat** batchfile.
