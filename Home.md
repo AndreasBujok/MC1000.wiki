@@ -6,7 +6,9 @@ __Table of content__
 - [Hardware](#hw)
 - [Mainboard](#pcb)
 - [Keyboard](#kbd)
+- [Assembler](#tasm32)
 - [GPIO](#gpio)
+
 
 ## System<a id="system"></a>
 
@@ -17,12 +19,12 @@ These repository will be stay for all homebrew software for these PCB like an Ar
 [Top](#system)
 
 ## Hardware<a id="hw"></a>
-- [INTEL 8039](https://github.com/AndreasBujok/MC1000/blob/master/Datasheet/8039/INTEL_8048.pdf) 8bit CPU
-- [INTEL 8251](Datasheet/8251/intel_8251.pdf) UART
-- [INTEL 8279](Datasheet/8279/INTEL_8279.pdf) Keyboard/Display Interface
+- [INTEL 8039](AndreasBujok/MC1000/blob/master/Datasheet/8039/INTEL_8048.pdf) 8bit CPU
+- [INTEL 8251](AndreasBujok/MC1000/blob/master/Datasheet/8251/intel_8251.pdf) UART
+- [INTEL 8279](AndreasBujok/MC1000/blob/master/Datasheet/INTEL_8279.pdf) Keyboard/Display Interface
+- 2 x [INTEL 8243](AndreasBujok/MC1000/blob/master/Datasheet/8243/INTEL_8243.pdf) Input/Output Expander
 - Program on 2716/2732 EPROM
 - Program memory extendible to additional 2716/2732 EPROM
-- 2 x [INTEL 8243](Datasheet/8243/INTEL_8243.pdf) Input/Output Expander
 - 4 digit 7 segment Display
 - 12 keys Keyboard (0-9,*,#)
 - 20 GPIO Input ports by opto-isolator
@@ -39,6 +41,30 @@ These repository will be stay for all homebrew software for these PCB like an Ar
 ![KEYBOARD](image/MC1000_KBD.jpg "Keyboard")
 
 [Top](#system)
+
+## Assembler<a id="tasm32"></a>
+As Assembler i provide the [TASM](AndreasBujok/MC1000/blob/master/TASM32) for the 8039 uC.
+I also provide the [dasm](AndreasBujok/MC1000/blob/master/dasm) (crossplatform) as second source.
+
+I prefer the **TASM** (under Windows) and therefore all the ***.src** files are developed with the TASM syntax, because i got additional an ***.lst** listfile (could not find HowTo with dasm).
+
+## Environtment variables ##
+1. Append the path where the TASM executable located to the system **PATH** variable.
+2. Create a new system variable **TASMTABS** with the path for the TASM *.tab files 
+
+See: [TASM Manual](AndreasBujok/MC1000/blob/master/TASM32/TASMMAN.HTM#ENVIRONMENT_VARIABLES)
+
+## Execute ##
+For execute the TASM, use the **go.bat** batchfile.
+
+**Syntax:** go.bat <*sourcefile*>
+
+
+![KEYBOARD](image/tasm32.jpg "tasm")
+
+[Top](#system)
+
+
 
 ## GPIO<a id="gpio"></a>
 
