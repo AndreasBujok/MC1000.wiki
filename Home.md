@@ -48,7 +48,7 @@ I also provide the [dasm](https://github.com/AndreasBujok/MC1000/tree/master/das
 
 I prefer the **TASM** (under Windows) and therefore all the ***.src** files are developed with the TASM syntax, because i got additional an ***.lst** listfile (could not find HowTo with dasm).
 
-## Environtment variables ##
+## Environment variables ##
 1. Append the path where the TASM executable located to the system **PATH** variable.
 2. Create a new system variable **TASMTABS** with the path for the TASM *.tab files 
 
