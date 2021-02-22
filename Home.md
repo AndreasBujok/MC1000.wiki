@@ -17,7 +17,7 @@ These repository will be stay for all homebrew software for these PCB like an Ar
 [Top](#system)
 
 ## Hardware<a id="hw"></a>
-- [INTEL 8039](MC1000/tree/master/Datasheet/8039/INTEL_8048.pdf) 8bit CPU
+- [INTEL 8039](MC1000/Datasheet/8039/INTEL_8048.pdf) 8bit CPU
 - [INTEL 8251](Datasheet/8251/intel_8251.pdf) UART
 - [INTEL 8279](Datasheet/8279/INTEL_8279.pdf) Keyboard/Display Interface
 - Program on 2716/2732 EPROM
